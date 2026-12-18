@@ -81,7 +81,15 @@ const CONFIG = {
   // Ticker
   const ticker = document.getElementById("ticker");
   if (ticker) {
-    const phrases = ["read. collect. own.", "for the love of stories", "by the community, for the community", "$SAKURA on ethereum", "one more chapter", "read. publish. connect."];
+    const phrases = [
+      "read. collect. create. own.",
+      "the community for the creators",
+      "40,000+ story lovers",
+      "sakura studio — 1-click anime",
+      "after hours — watch in sync",
+      "$SAKURA on ethereum",
+      "stories in bloom"
+    ];
     const fl = '<svg aria-hidden="true"><use href="#i-sakura"/></svg>';
     const one = phrases.map(p => "<span>" + p + fl + "</span>").join("");
     ticker.innerHTML = one + one;
