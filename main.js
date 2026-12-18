@@ -4,8 +4,8 @@
 //  Empty social links stay hidden automatically.
 // ============================================================
 const CONFIG = {
-  CONTRACT_ADDRESS: "",
-  X_URL: "",
+  CONTRACT_ADDRESS: "0xf35894f2ae1396a1ec0d5d240ff34e14f637f268",
+  X_URL: "https://x.com/sakuracoinX",
   TELEGRAM_URL: ""
 };
 
